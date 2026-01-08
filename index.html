@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Roshni 🎂</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<!-- PAGE 0 -->
+<section class="page show" id="page0">
+  <div class="card lock">
+    <h2>🔐 Chotaa Saa Sawaal</h2>
+    <p>What is Roshni’s favourite food?</p>
+    <input type="text" id="password" placeholder="Type here…">
+    <button onclick="unlock()">Unlock 💕</button>
+    <span id="error"></span>
+  </div>
+</section>
+
+<!-- PAGE 1 -->
+<section class="page" id="page1">
+  <div class="card big-card">
+
+    <h1>🎉 Happy Birthday</h1>
+
+    <h2 class="glow-name">
+      ROSHNIII <span class="heart-glow">💖</span>
+    </h2>
+
+    <p class="soft">
+  Hamesha aise hi pyaari aur special raho 💕<br>
+  Tumhari ek smile, hazaar khushiyan 💖<br>
+  Hamesha khush raho, hamesha chamakte raho ✨
+</p>
+
+
+    <hr class="soft-line">
+
+    <h3>💞 Your Name Means</h3>
+
+    <div class="meaning-list">
+      <div onclick="reveal(this,'Radiant - Dil ki Roshni')">R <span class="line"></span></div>
+      <div onclick="reveal(this,'Optimistic - Hamesha positive')">O <span class="line"></span></div>
+      <div onclick="reveal(this,'Sweet - Bohot pyaari')">S <span class="line"></span></div>
+      <div onclick="reveal(this,'Heartfelt - Pathhar Dil Ki Rani')">H <span class="line"></span></div>
+      <div onclick="reveal(this,'Noor - Apka Chehree Ka Noor')">N <span class="line"></span></div>
+      <div onclick="reveal(this,'Innocent - Nadaan Pyaari Roshnii')">I <span class="line"></span></div>
+    </div>
+
+    <p class="tap-hint">Tap a letter 💕</p>
+
+  </div>
+
+  <div class="nav next" onclick="go(2)">➜</div>
+</section>
+<!-- PHOTO PAGES -->
+<section class="page" id="page2">
+  <div class="card photo">
+    <img src="images/pic1.jpeg">
+    <p>
+  Tumhari aankhon mein basi Roshni ✨<br>
+  zindagi ko aur khoobsurat bana deti hai 💕<br>
+  Dua hai yeh aankhen<br>
+  sirf khushiyan dekhein ✨
+</p>
+
+  </div>
+  <div class="nav back" onclick="go(1)">⬅</div>
+  <div class="nav next" onclick="go(3)">➜</div>
+</section>
+
+<section class="page" id="page3">
+  <div class="card photo">
+    <img src="images/pic2.jpeg">
+    <p>
+  Tumhari muskaan ek chhoti si Roshni hai ✨<br>
+  jo sab kuch khoobsurat bana deti hai 💕<br>
+  Yeh smile<br>
+  hamesha yunhi chamakti rahe ✨
+</p>
+
+  </div>
+  <div class="nav back" onclick="go(2)">⬅</div>
+  <div class="nav next" onclick="go(4)">➜</div>
+</section>
+
+<section class="page" id="page4">
+  <div class="card photo">
+    <img src="images/pic3.jpeg">
+    <p>Tumhari awaaz ki Sweetness<br>
+har baat ko khaas bana deti hai ✨</p>
+  </div>
+  <div class="nav back" onclick="go(3)">⬅</div>
+  <div class="nav next" onclick="go(5)">➜</div>
+</section>
+
+<section class="page" id="page5">
+  <div class="card photo glow">
+    <img src="images/pic5.jpeg">
+    <h3>🎂 Happy Birthday ROSHNI 🎂</h3>
+    <p>
+      
+Tum jaisi ho, bilkul waise hi perfect ho 💕<br>
+Tumhari roshni se zindagi aur khoobsurat lagti hai ✨<br>
+Hamesha muskurati raho, hamesha chamakti raho 🌷
+    </p>
+    <button class="celebrate" onclick="celebrate()">🎁 Roshniiii Chamkadooo 🎁</button>
+  </div>
+  <div class="nav back" onclick="go(4)">⬅</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
